@@ -48,6 +48,7 @@ main, section[id] { scroll-margin-top: 74px; }
 .closing h2 { font-size: clamp(1.85rem, 3.2vw, 2.7rem); line-height: 1.12; }
 .closing p { margin-top: 12px; max-width: 60ch; }
 .action { display: inline-flex; padding: 13px 22px; text-decoration: none; font-weight: 700; color: var(--ink); background: var(--bone); white-space: nowrap; }
+.method-link { color: var(--bone); }
 .action:hover { text-decoration: underline; }
 .action:focus-visible { outline-color: var(--bone); }
 footer { padding-block: 20px; color: var(--muted); font-size: .83rem; }
@@ -63,3 +64,15 @@ footer { padding-block: 20px; color: var(--muted); font-size: .83rem; }
   .closing { align-items: flex-start; flex-direction: column; gap: 20px; }
   main, section[id] { scroll-margin-top: 64px; }
 }
+.sample { margin: 12px 0 20px; padding: 2px 16px; background: var(--bone); border-left: 2px solid var(--accent); }
+.sample summary { padding-block: 12px; min-height: 44px; color: var(--accent); cursor: pointer; font-weight: 650; }
+.sample summary:hover { text-decoration: underline; text-underline-offset: .23em; }
+.sample p { font-size: .97rem; }
+.answer { margin: 4px 0 8px; border-top: 1px solid var(--rule); }
+.answer[open] { padding-bottom: 12px; }
+.offers { margin-block: 20px; width: 100%; border-collapse: collapse; font-size: .92rem; line-height: 1.4; font-variant-numeric: tabular-nums; }
+.offers caption { padding-bottom: 8px; text-align: left; font-weight: 650; }
+.offers th, .offers td { padding: 9px 5px; border-bottom: 1px solid var(--rule); text-align: right; }
+.offers th:first-child { padding-left: 0; text-align: left; }
+.offers tbody th { font-weight: 450; }
+.offers thead { background: var(--bone); }

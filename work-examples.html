@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AI at work: team training examples and tool selection | Haris Rahi</title>
-  <meta name="description" content="See how Haris Rahi approaches grant proposals, invoice checks and negotiation practice, and how your team can use its own work to compare AI tools.">
+  <meta name="description" content="See how Haris Rahi approaches proposal writing, invoice reconciliation and supplier renewals, and how your team can use its own work to compare AI tools.">
   <link rel="canonical" href="https://harisrahi.ai/work-examples">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Haris Rahi">
   <meta property="og:url" content="https://harisrahi.ai/work-examples">
   <meta property="og:title" content="AI at work: team training examples and tool selection | Haris Rahi">
-  <meta property="og:description" content="See how Haris Rahi approaches grant proposals, invoice checks and negotiation practice, and how your team can use its own work to compare AI tools.">
+  <meta property="og:description" content="See how Haris Rahi approaches proposal writing, invoice reconciliation and supplier renewals, and how your team can use its own work to compare AI tools.">
   <meta property="og:image" content="https://harisrahi.ai/assets/haris-headshot-760.jpg">
   <meta name="twitter:card" content="summary">
   <link rel="stylesheet" href="/assets/work-examples.css">
@@ -33,8 +33,9 @@
         </div>
         <nav class="contents" aria-label="On this page">
           <a href="#proposals">Check proposal, grant and campaign claims <span aria-hidden="true">↓</span></a>
-          <a href="#invoices">Check figures against the originals <span aria-hidden="true">↓</span></a>
-          <a href="#negotiations">Rehearse a supplier negotiation <span aria-hidden="true">↓</span></a>
+          <a href="#invoices">Check an invoice batch and its exceptions <span aria-hidden="true">↓</span></a>
+          <a href="#negotiations">Compare offers and rehearse a renewal <span aria-hidden="true">↓</span></a>
+          <a href="#handoffs">Hand over a contract folder <span aria-hidden="true">↓</span></a>
           <a href="#choosing-tools">Compare AI tools on one task <span aria-hidden="true">↓</span></a>
         </nav>
       </div>
@@ -45,24 +46,50 @@
         <div><p class="label">Sales proposals, grants and campaigns</p><h2>What can we actually promise?</h2></div>
         <div class="copy">
           <p>Bring a live customer questionnaire to a session. I’d have your reps draft an answer with AI, then check it against the approved support policy. If the draft turns a response-time target into a guarantee, the reps need to catch that before it goes back to the customer.</p>
-          <p>I helped nonprofits develop an AI tool for drafting grant proposals. A question I’d ask when reviewing a draft together is whether last year’s attendance figure counts individual people or repeat visits. That changes what the team can tell a funder about its reach.</p>
+          <p>I helped nonprofits develop an AI tool for drafting grant proposals. A question I’d ask when reviewing a draft together is whether last year’s attendance figure counts individual people or repeat visits. Then I’d ask the program lead to put that answer into the words they use with the people they serve.</p>
           <p>A campaign team could use the same check when it turns approved product wording into a headline. Does the shorter version promise more than the original?</p>
         </div>
       </section>
       <section id="invoices" class="record">
-        <div><p class="label">Finance and operations</p><h2>Where did that number come from?</h2></div>
+        <div><p class="label">Finance and operations</p><h2>Can I trace that figure to the invoice?</h2></div>
         <div class="copy">
-          <p>In a personal experiment, I used Claude Cowork to turn public invoice images into a spreadsheet. I chose the line-item fields first, checked the text after extraction, then checked it again once it was organized. Only then did I combine the records.</p>
-          <p>I kept the original images and a log of the work. Keeping those images made it possible to trace a number in the spreadsheet back to its original invoice.</p>
-          <a class="source" href="https://www.linkedin.com/feed/update/urn:li:activity:7417740529842663424/">See the invoice experiment on LinkedIn</a>
+          <p>In a personal experiment, I used Claude Cowork to turn public invoice images into a spreadsheet. I chose the fields and checked the extracted text before combining the records. In the exception log, one net line amount came through as <strong>193731</strong>. The source invoice reads <strong>1,937.31</strong>. The spreadsheet entry for that line matches the invoice.</p>
+          <a class="source" href="https://www.linkedin.com/feed/update/urn:li:activity:7417740529842663424/">See the original invoice experiment on LinkedIn</a>
+          <details class="sample">
+            <summary>Try a six-row invoice check</summary>
+            <p>This separate exercise uses fictional invoice excerpts and a draft register. Try reconciling the rows before looking at the result.</p>
+            <a class="source" href="/assets/invoice-check-sample.txt">Open the source excerpts and register (text)</a>
+            <details class="answer">
+              <summary>See the result and the four exceptions</summary>
+              <p>In one AI review of the text sample, the model kept A and C, excluded B as a duplicate, changed D to a $42 credit, held E for an unreadable amount and corrected F to $799.20 including tax. All six decisions matched the answer key. The known total was $1,712.10, with E still open.</p>
+              <p><a href="/assets/invoice-check-run.txt">Read the model’s six decisions (text)</a>. This text exercise leaves image quality, review time and performance on your invoices to be tested separately.</p>
+            </details>
+          </details>
+          <p>For a controller, the deciding question is whether this beats today’s process <em>after review</em>. Pick a redacted, previously checked batch, including exceptions. Set aside the approved answers. Have reviewers use both methods, swapping on a second comparable batch so nobody checks the same invoices twice. Compare missed exceptions, false alarms, wrong amounts and total staff minutes through sign-off. You set the pass mark. If the current process wins, keep it.</p>
         </div>
       </section>
       <section id="negotiations" class="record">
-        <div><p class="label">Team training</p><h2>How do we practise before the supplier call?</h2></div>
+        <div><p class="label">Procurement and sourcing</p><h2>Is the lower price worth the longer commitment?</h2></div>
         <div class="copy">
-          <p>At Accenture I built S2C IQ, a tool for sourcing and contracting teams that includes negotiation simulation. I also taught the practitioners who would use the tools I built there.</p>
-          <p>Here’s a rehearsal you could bring to a session. A supplier offers a lower price in exchange for a longer commitment. I’d have AI play the supplier. Your buyer can ask for a shorter term in one round and a price review in the next, then decide which argument to take into the call.</p>
+          <p>At Accenture I built S2C IQ, which helps sourcing and contracting teams practise negotiations. I also taught practitioners to use the tools I built. Within six months of my first deployment there, over 300 practitioners were using AI daily. <a href="/#proof">Read the procurement proof</a>.</p>
+          <p>Here’s a renewal exercise I’d use with a category team. Both fictional offers cover the same service at fixed rates, with no early exit. The first includes support at $10,000 a month for 12 months. The second quotes $9,000 a month for 36 months, plus $800 a month for required support.</p>
+          <table class="offers">
+            <caption>What the team would take into the negotiation</caption>
+            <thead><tr><th scope="col">Fixed price, same scope</th><th scope="col">12 months</th><th scope="col">36 months</th></tr></thead>
+            <tbody><tr><th scope="row">First year with support</th><td>$120,000</td><td>$117,600</td></tr>
+            <tr><th scope="row">Full commitment</th><td>$120,000</td><td>$352,800</td></tr></tbody>
+          </table>
+          <p>The first-year difference is $2,400. Is that enough to commit for two more years? The short offer gives no price for years two and three, so the three-year cost comparison is still open. Your sourcing manager marks the terms behind each figure and rehearses a request with AI playing the supplier. Would the supplier keep the $9,800 monthly price including support and let us exit after year one without a fee?</p>
+          <p>For a CPO deciding whether to extend the training, I’d ask another manager from the same training to prepare the next renewal brief independently. Can they trace the figures to the offers, explain the risk and defend their recommendation to finance?</p>
           <a class="source" href="/testimonials">Read what practitioners say about learning with me</a>
+        </div>
+      </section>
+      <section id="handoffs" class="record">
+        <div><p class="label">Legal and business operations</p><h2>Can the next person find the right file?</h2></div>
+        <div class="copy">
+          <p>I tried this with 34 publicly available contracts. I had AI propose a filing plan and flag its assumptions before I approved any changes. The output included a spreadsheet showing where each contract went and a log of items that needed a person’s review.</p>
+          <p>For an account handover, start with copies the folder owner has cleared for the tool. The owner approves the proposed changes. Then the incoming colleague uses their own access to find the signed agreement, trace it to the original and identify the open questions.</p>
+          <a class="source" href="https://www.linkedin.com/feed/update/urn:li:activity:7420255933915750401/">See the contract filing experiment on LinkedIn</a>
         </div>
       </section>
       <section id="choosing-tools" class="record decision">
@@ -70,14 +97,14 @@
         <div class="copy">
           <p>I help the people who will use a tool decide how to judge it. Take the invoice example. Give each option the same invoices, including one with a hard-to-read amount. Agree up front that an acceptable answer must flag the uncertainty and let a reviewer find the original line.</p>
           <p>The person who handles invoices compares each option with the way the team works today. Which figures needed correcting? How long did it take to get to a checked spreadsheet?</p>
-          <p>I help your team put those findings and the costs to buy, set up and run each option into a side-by-side comparison. That gives you something to take into a purchase or renewal discussion. Your team owns the decision.</p>
+          <p>I help your team put those findings and the costs to buy, set up and run each option into a side-by-side comparison. That gives you something to take into a purchase or renewal discussion. Time freed for other work and cash taken out of the budget are separate figures. Your team owns the decision.</p>
         </div>
       </section>
     </div>
     <section class="next" aria-labelledby="next-title">
       <div class="wrap closing">
         <div><h2 id="next-title">What’s on your team’s desk?</h2>
-        <p>Tell me about one task your team wants to improve, or a tool you’re considering and the job it needs to do.</p></div>
+        <p>Tell me about one task your team wants to improve, or a tool you’re considering and the job it needs to do. <a class="method-link" href="/#how-it-works">See how team sessions work</a>.</p></div>
         <a class="action" href="/enquiry">Start a conversation</a>
       </div>
     </section>
